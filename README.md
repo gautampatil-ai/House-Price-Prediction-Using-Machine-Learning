@@ -2,4 +2,4 @@
 
 Live Web Application link in below 👇⬇️ 
 
-https://house-price-prediction-ml-project-a9s2r7lhi5orsras2nrucr.streamlit.app/
+https://house-price-prediction-using-machine-learning-jk6ka6dmwyrvapp8.streamlit.app/
